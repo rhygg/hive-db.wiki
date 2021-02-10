@@ -51,6 +51,19 @@ Subtract a value from a data(number) in a key
 mongo.subtract('age', 4)
 // subtracts 4 from the age
 ```
+Delete the data
+```js 
+mongo.del('age').then(console.log('Deleted'))
+// -> Deleted 
+```
+fetch all elements from an array.
+```js
+mongo.all('name');
+```
+Delete all
+```js
+mongo.delAll('name');
+```
 Create data models!
 ```js
 const age = mongo.table('age')
