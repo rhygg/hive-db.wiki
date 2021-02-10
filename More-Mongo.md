@@ -6,7 +6,7 @@ const hive = require('hive-db');
 const {database} = hive.mongo;
 const db = new database("mongodb+srv://wyvern:thebestbot@cluster0.67lsz.mongodb.net", "JSON", {useUnique: True})
 ```
-## What this means?
+## What does this mean?
  The database constructor initializes the mongodb connection using the uri. The **JSON** parameter helps it recognize the data if stored in json. It can be left default if you don't want to actually use JSON, it won't harm. The **UseUnique** param on the other hand asks if the data should be checked for its uniqueness, i.e., every data in each and every key is different from each other.
 And that's pretty much it for the definition of the connection module.
 
