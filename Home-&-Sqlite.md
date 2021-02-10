@@ -8,6 +8,10 @@ This wiki will provide you with as much information needed to get started with *
 `mongo -> hive.mongo`, and
 `sqlite -> hive.sqlite`
 The sqlite, would better be said `better-sqlite3`
+# Table of Content
+> [Home & Sqlite](https://github.com/Rhydderchc/hive-db/wiki/Home&Sqlite)
+> [More Sqlite](https://github.com/Rhydderchc/hive-db/wiki/MoreSqlite)
+>[MongoDB]( [Home & Sqlite](https://github.com/Rhydderchc/hive-db/wiki/MongoDb))
 
 # Lets Start 
 
